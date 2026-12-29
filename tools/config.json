@@ -1,0 +1,33 @@
+{
+ "n": 5909,
+ "name": "Planting & Harvests Curator",
+ "function": "Record of yield by field plot",
+ "palette": "#ef476f",
+ "layout": "dial",
+ "port": 59090,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (planting and harvest tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V52 M60 66 q-26 2-34-22 q24-4 34 22 M60 56 q24 2 32-20 q-22-6-32 20\" fill=\"none\" stroke=\"#ef476f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 104 h64\" stroke=\"#ef476f\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
